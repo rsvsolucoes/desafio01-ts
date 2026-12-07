@@ -30,9 +30,14 @@ Este relatório resume as implementações realizadas nos desafios do projeto Di
 
 - Criadas instâncias de `PeopleAccount`, `CompanyAccount` e `BonusAccount`.
 - Adicionadas chamadas para demonstrar consulta de nome, depósitos, saques, empréstimo empresarial e consulta de saldo.
+- Melhorada a visualização das operações financeiras, exibindo de forma clara o tipo da operação, o saldo anterior, o valor informado ou creditado e o saldo final.
+- A representação inclui distinção entre depósito convencional, saque, empréstimo e depósito com bônus, facilitando o acompanhamento da alteração do saldo.
 
 ## Verificação
 
-- `npm run dev` executou com sucesso após as alterações.
-- Os exemplos confirmaram, entre outros resultados, depósito bônus de 100 com crédito de 110 e saldo final de 70 após saque de 40.
-- A verificação `tsc --noEmit` foi tentada, mas o TypeScript instalado apresentou erros de sintaxe ao ler `node_modules/@types/node/ffi.d.ts`.
+- Atualizado o TypeScript para a versão `7.0.2`.
+- Atualizado o executor de TypeScript para `tsx` na versão `4.23.15`.
+- O script `dev` passou a executar `tsx watch app.ts`.
+- O script `typecheck` executa `tsc --noEmit`.
+- `npx tsx app.ts` executou com sucesso após a atualização do ambiente.
+- `npm run typecheck` passou sem erros com o TypeScript `7.0.2`.
